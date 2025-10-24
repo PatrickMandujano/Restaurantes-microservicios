@@ -9,8 +9,8 @@ import org.springframework.stereotype.Component;
 import org.springframework.web.client.RestClientException;
 import org.springframework.web.client.RestTemplate;
 
-import com.restaurante.usuario_service.dto.EmailRequest;
-import com.restaurante.user_service.dto.resetPassword.EmailResetRequest;
+import com.restaurante.usuario_service.dto.CorreoRequest;
+import com.restaurante.usuario_service.dto.resetPassword.EmailResetRequest;
 import com.restaurante.usuario_service.exception.AuthException;
 
 import java.util.HashMap;
@@ -29,13 +29,13 @@ public class NotificaciónCliente {
     private String frontendUrl;
 
 
-    public void sendWelcomeEmail(EmailRequest emailRequest) {
+    public void sendWelcomeEmail(CorreoRequest correoRequest) {
         try {
             String url = notificationServiceUrl + "/welcome-email";
-            restTemplate.postForEntity(url, emailRequest, String.class);
-            log.info("Welcome email sent successfully to {}", emailRequest.getToEmail());
+            restTemplate.postForEntity(url, correoRequest, String.class);
+            log.info("Welcome email sent successfully to {}", correoRequest.getToCorreo());
         } catch (Exception e) {
-            log.error("Failed to send welcome email to {}", emailRequest.getToEmail(), e);
+            log.error("Failed to send welcome email to {}", correoRequest.getToCorreo(), e);
             throw new AuthException("Failed to send welcome email");
         }
     }

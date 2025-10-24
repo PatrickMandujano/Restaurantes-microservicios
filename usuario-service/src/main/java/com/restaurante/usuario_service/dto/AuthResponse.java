@@ -1,4 +1,4 @@
-package com.restaurante.user_service.dto;
+package com.restaurante.usuario_service.dto;
 
 import lombok.AllArgsConstructor;
 import lombok.Data;

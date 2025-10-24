@@ -21,4 +21,5 @@
     <fullyQualifiedTypeName name="com.restaurante.equipoRest.restaurante_service.repository.RestauranteRepository"/>
     <fullyQualifiedTypeName name="com.restaurante.equipoRest.restaurante_service.dto.MenuItemDTO"/>
     <fullyQualifiedTypeName name="org.springframework.security.core.userdetails.UserDetails"/>
+    <fullyQualifiedTypeName name="com.restaurante.usuario_service.dto.CorreoRequest"/>
 </qualifiedTypeNameHistroy>
