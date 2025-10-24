@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<qualifiedTypeNameHistroy>
+    <fullyQualifiedTypeName name="lombok.Builder"/>
+    <fullyQualifiedTypeName name="com.restaurante.pedido_service.model.Pedido.EstadoPedido"/>
+    <fullyQualifiedTypeName name="com.restaurante.pedido_service.model.Pedido.EstadoPago"/>
+    <fullyQualifiedTypeName name="java.util.List"/>
+    <fullyQualifiedTypeName name="com.restaurante.pedido_service.model.PedidoItem"/>
+    <fullyQualifiedTypeName name="com.restaurante.pedido_service.model.Pedido"/>
+    <fullyQualifiedTypeName name="java.time.LocalDateTime"/>
+    <fullyQualifiedTypeName name="com.restaurante.pedido_service.dto.PedidoItemResponse"/>
+    <fullyQualifiedTypeName name="com.restaurante.pedido_service.client.UsuarioServiceClient"/>
+    <fullyQualifiedTypeName name="com.restaurante.pedido_service.dto.PedidoResponse"/>
+    <fullyQualifiedTypeName name="com.restaurante.equipoRest.restaurante_service.config.FileStorageProperties"/>
+    <fullyQualifiedTypeName name="com.restaurante.equipoRest.restaurante_service.exception.FileStorageException"/>
+    <fullyQualifiedTypeName name="com.restaurante.equipoRest.restaurante_service.exception.ResourceNotFoundException"/>
+    <fullyQualifiedTypeName name="com.restaurante.equipoRest.restaurante_service.model.MenuItem"/>
+    <fullyQualifiedTypeName name="com.restaurante.equipoRest.restaurante_service.RestauranteServiceApplication"/>
+    <fullyQualifiedTypeName name="com.restaurante.equipoRest.restaurante_service.dto.RestaurantDTO"/>
+    <fullyQualifiedTypeName name="com.restaurante.equipoRest.restaurante_service.exception.RestauranteNotFoundException"/>
+    <fullyQualifiedTypeName name="com.restaurante.equipoRest.restaurante_service.model.Restaurante"/>
+    <fullyQualifiedTypeName name="com.restaurante.equipoRest.restaurante_service.repository.RestauranteRepository"/>
+    <fullyQualifiedTypeName name="com.restaurante.equipoRest.restaurante_service.dto.MenuItemDTO"/>
+    <fullyQualifiedTypeName name="org.springframework.security.core.userdetails.UserDetails"/>
+</qualifiedTypeNameHistroy>

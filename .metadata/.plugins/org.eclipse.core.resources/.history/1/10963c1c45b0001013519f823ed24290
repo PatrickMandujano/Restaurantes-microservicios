@@ -1,0 +1,8 @@
+package com.restaurante.pedido_service.constant;
+
+import java.math.BigDecimal;
+
+public class Constants {
+	//IGV es el valor constante
+    public static final BigDecimal IGV = BigDecimal.valueOf(0.10);
+}

@@ -1,0 +1,10 @@
+package com.restaurante.pedido_service.client;
+
+import org.springframework.cloud.openfeign.FeignClient;
+
+@FeignClient(name = "usuario-service", url = "http://localhost:8081")
+public interface UsuarioServiceClient {
+
+    @GetMapping("/api/v1/users/{userId}")
+    UsuarioDTO getUserById(@PathVariable Integer userId);
+}

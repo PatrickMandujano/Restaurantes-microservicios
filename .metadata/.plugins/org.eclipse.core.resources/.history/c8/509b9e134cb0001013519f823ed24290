@@ -1,0 +1,8 @@
+package com.restaurante.equipoRest.restaurante_service.projection
+
+public interface RestauranteProjection {
+    Integer getRestaurantId();
+    String getName();
+    String getAddress();
+    String getImage();
+}

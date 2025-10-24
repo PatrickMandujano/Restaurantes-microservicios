@@ -1,0 +1,8 @@
+package com.restaurante.pedido_service.client;
+
+@FeignClient(name = "usuario-service", url = "http://localhost:8081")
+public interface UsuarioServiceClient {
+
+    @GetMapping("/api/v1/users/{userId}")
+    UserDTO getUserById(@PathVariable Integer userId);
+}
