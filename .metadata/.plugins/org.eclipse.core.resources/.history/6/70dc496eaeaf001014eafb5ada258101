@@ -1,5 +1,0 @@
-package com.restaurante.pedido_service.model;
-
-public class PedidoItem {
-
-}

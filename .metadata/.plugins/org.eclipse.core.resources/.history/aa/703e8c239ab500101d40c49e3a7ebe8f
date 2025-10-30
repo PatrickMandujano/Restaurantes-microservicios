@@ -1,0 +1,10 @@
+package com.restaurante.notificacion_service.dto;
+
+@NoArgsConstructor
+@AllArgsConstructor
+@Builder
+@Data
+public class CorreoRequest {
+	private String toCorreo;
+    private String nombreusuario;
+}

@@ -1,7 +1,0 @@
-package com.restaurante.pedido_service.client;
-
-@FeignClient(name = "notificacion-service", url = "http://localhost:8084")
-public interface NotificacionClient {
-    @PostMapping("/api/v1/notifications/order")
-    String sendOrderNotification(@RequestBody OrderResponse orderResponse);
-}

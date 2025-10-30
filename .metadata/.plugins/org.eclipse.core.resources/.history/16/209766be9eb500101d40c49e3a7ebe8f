@@ -1,0 +1,22 @@
+package com.restaurante.notificacion_service.service;
+
+import jakarta.mail.MessagingException;
+import jakarta.mail.internet.MimeMessage;
+import lombok.RequiredArgsConstructor;
+import org.springframework.beans.factory.annotation.Value;
+import org.springframework.mail.javamail.JavaMailSender;
+import org.springframework.mail.javamail.MimeMessageHelper;
+import org.springframework.stereotype.Service;
+import org.thymeleaf.TemplateEngine;
+import org.thymeleaf.context.Context;
+import org.thymeleaf.exceptions.TemplateInputException;
+
+import com.restaurante.notificacion_service.dto.PedidoResponse;
+
+import java.util.Map;
+
+@Service
+@RequiredArgsConstructor
+public class CorreoService {
+
+}

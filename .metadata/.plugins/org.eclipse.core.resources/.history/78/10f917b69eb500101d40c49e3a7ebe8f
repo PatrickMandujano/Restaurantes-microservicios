@@ -1,0 +1,5 @@
+package com.restaurante.notificacion_service.service;
+
+public class CorreoService {
+
+}

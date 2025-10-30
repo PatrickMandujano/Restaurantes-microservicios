@@ -1,9 +1,0 @@
-package com.restaurante.pedido_service.client;
-
-import org.springframework.cloud.openfeign.FeignClient;
-
-@FeignClient(name = "restaurant-service", url = "http://localhost:8082")
-public interface RestauranteClient {
-    @GetMapping("/api/v1/menu-items/{menuItemId}")
-    BigDecimal getPriceByMenuItemId(@PathVariable Integer menuItemId);
-}
